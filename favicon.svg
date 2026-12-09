@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Three stacked layers of the timeline (glacier, blush, celadon) with wavy edges, on the pale surface. -->
+  <clipPath id="c"><rect width="32" height="32" rx="7"/></clipPath>
+  <g clip-path="url(#c)">
+    <rect width="32" height="32" fill="#EEF0EC"/>
+    <path d="M0 9.5C5 7.5 10 7.5 16 9s11 1.5 16-.5V32H0Z" fill="#98B6C8"/>
+    <path d="M0 17c6-2 11-1.5 16 0s10 1.8 16 0V32H0Z" fill="#CBA58D"/>
+    <path d="M0 24.5c5-1.8 10-1.6 16 0s11 1.4 16-.6V32H0Z" fill="#6C9578"/>
+  </g>
+</svg>
